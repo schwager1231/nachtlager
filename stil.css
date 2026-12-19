@@ -1,0 +1,72 @@
+:root{--nacht:#0D1625;--karte:#16243B;--linie:#24324A;--text:#EEF2F7;--leise:#8E9BB0;--gold:#F2A541;--gold-hell:#FFC777;--tuerkis:#1F6F6B;--tuerkis-hell:#7FD8CF}
+*{box-sizing:border-box}
+html{background:var(--nacht)}
+body{margin:0;color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:radial-gradient(1200px 600px at 80% -10%,#1d2d4f 0,transparent 60%),var(--nacht)}
+a{color:var(--tuerkis-hell)}
+a:hover{color:var(--gold-hell)}
+.kopf{max-width:960px;margin:auto;padding:18px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.kopf .marke{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;font-size:19px;margin-right:auto}
+.kopf .marke img{width:36px;height:36px;border-radius:9px}
+.kopf nav a{color:var(--leise);text-decoration:none;margin-left:16px;font-size:15px}
+.kopf nav a:hover,.kopf nav a[aria-current]{color:var(--gold-hell)}
+main{max-width:960px;margin:auto;padding:10px 20px 60px}
+.held{display:grid;grid-template-columns:1fr 220px;gap:36px;align-items:center;padding:40px 0 30px}
+.held img{width:220px;height:220px;border-radius:48px;box-shadow:0 20px 60px #0008}
+.held h1{font-size:44px;line-height:1.1;margin:0 0 6px}
+.held h1 span{color:var(--gold-hell)}
+.held .unter{font-size:21px;color:var(--leise);margin:0 0 20px}
+.knopf{display:inline-block;background:linear-gradient(180deg,var(--gold-hell),var(--gold));color:#1a1206;font-weight:700;padding:13px 22px;border-radius:14px;text-decoration:none}
+.knopf:hover{color:#1a1206;filter:brightness(1.05)}
+.knopf.still{background:none;border:1px solid var(--linie);color:var(--text);font-weight:600}
+.hinweis{font-size:14px;color:var(--leise);margin-top:10px}
+.band{background:linear-gradient(135deg,var(--tuerkis),#174f4c);border-radius:18px;padding:20px 24px;margin:10px 0 40px}
+.band b{color:var(--gold-hell);letter-spacing:.06em;font-size:13px;display:block;margin-bottom:4px}
+.band p{margin:0}
+.raster{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.karte{background:var(--karte);border:1px solid var(--linie);border-radius:18px;padding:20px 22px}
+.karte h3{margin:0 0 8px;color:var(--gold-hell);font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+.karte ul{margin:0;padding-left:18px}
+.karte li{margin:4px 0}
+h2{color:var(--gold-hell);margin:44px 0 12px}
+h3{color:var(--tuerkis-hell);margin:24px 0 4px}
+.leise{color:var(--leise);font-size:15px}
+.text{max-width:760px}
+.fuss{border-top:1px solid var(--linie);max-width:960px;margin:auto;padding:22px 20px 40px;color:var(--leise);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+.fuss a{color:var(--leise)}
+.fuss span{margin-right:auto}
+@media (max-width:760px){
+ .held{grid-template-columns:1fr;text-align:center;padding-top:20px}
+ .held img{order:-1;width:150px;height:150px;border-radius:34px;margin:auto}
+ .held h1{font-size:34px}
+ .raster{grid-template-columns:1fr}
+ .kopf nav a{margin:0 14px 0 0}
+}
+/* Reisestimmung */
+.buehne{position:relative;min-height:780px;display:flex;align-items:flex-start;overflow:hidden}
+.buehne>img.szene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.buehne .inhalt{position:relative;max-width:960px;width:100%;margin:0 auto;padding:70px 20px 0;display:flex;gap:28px;align-items:center}
+.buehne .inhalt img{width:112px;height:112px;border-radius:26px;box-shadow:0 14px 40px #0009}
+.buehne h1{font-size:48px;line-height:1.08;margin:0 0 10px;text-shadow:0 2px 20px #0008}
+.buehne h1 span{color:var(--gold-hell)}
+.buehne .unter{font-size:21px;margin:0 0 22px;max-width:600px;text-shadow:0 2px 14px #000a}
+.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px}
+.drei .karte{padding:0;overflow:hidden}
+.drei .karte img{display:block;width:100%;height:auto}
+.drei .karte div{padding:18px 22px 22px}
+.drei .karte p{margin:0 0 10px}
+.zeile{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center;margin:50px 0}
+.zeile img{width:100%;border-radius:22px}
+.zitat{font-size:22px;line-height:1.45;color:var(--gold-hell);font-style:italic;text-align:center;max-width:680px;margin:56px auto}
+@media (max-width:760px){
+ .buehne{min-height:900px}
+ .buehne .inhalt{flex-direction:column;align-items:flex-start;padding-top:24px}
+ .buehne .inhalt img{width:84px;height:84px;border-radius:20px}
+ .buehne h1{font-size:36px}
+ .drei,.zeile{grid-template-columns:1fr}
+}
+.tagebuch{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin:20px 0 60px}
+.tagebuch img{width:100%;border-radius:24px;box-shadow:0 20px 50px #0007}
+.tagebuch h2{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:400;font-style:italic;font-size:34px;line-height:1.2;margin:0 0 14px}
+.tagebuch p{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-size:18px;line-height:1.7;color:#E7E2D6}
+.tagebuch .gruss{color:var(--gold-hell);font-style:italic}
+@media (max-width:760px){.tagebuch{grid-template-columns:1fr}}
