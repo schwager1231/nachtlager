@@ -45,7 +45,7 @@ h3{color:var(--tuerkis-hell);margin:24px 0 4px}
 .buehne{position:relative;min-height:780px;display:flex;align-items:flex-start;overflow:hidden}
 .buehne>img.szene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
 .buehne .inhalt{position:relative;max-width:960px;width:100%;margin:0 auto;padding:70px 20px 0;display:flex;gap:28px;align-items:center}
-.buehne .inhalt img{width:112px;height:112px;border-radius:26px;box-shadow:0 14px 40px #0009}
+.buehne .inhalt>img{width:112px;height:112px;border-radius:26px;box-shadow:0 14px 40px #0009}
 .buehne h1{font-size:48px;line-height:1.08;margin:0 0 10px;text-shadow:0 2px 20px #0008}
 .buehne h1 span{color:var(--gold-hell)}
 .buehne .unter{font-size:21px;margin:0 0 22px;max-width:600px;text-shadow:0 2px 14px #000a}
@@ -60,7 +60,7 @@ h3{color:var(--tuerkis-hell);margin:24px 0 4px}
 @media (max-width:760px){
  .buehne{min-height:900px}
  .buehne .inhalt{flex-direction:column;align-items:flex-start;padding-top:24px}
- .buehne .inhalt img{width:84px;height:84px;border-radius:20px}
+ .buehne .inhalt>img{width:84px;height:84px;border-radius:20px}
  .buehne h1{font-size:36px}
  .drei,.zeile{grid-template-columns:1fr}
 }
@@ -70,3 +70,10 @@ h3{color:var(--tuerkis-hell);margin:24px 0 4px}
 .tagebuch p{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-size:18px;line-height:1.7;color:#E7E2D6}
 .tagebuch .gruss{color:var(--gold-hell);font-style:italic}
 @media (max-width:760px){.tagebuch{grid-template-columns:1fr}}
+.badge{display:inline-block;vertical-align:middle;margin:0 12px 0 0;line-height:0}
+.badge img{height:48px;width:auto}
+.danke{background:var(--karte);border:1px solid var(--linie);border-radius:22px;padding:24px 26px;margin:56px 0 10px}
+.danke h2{margin:0 0 6px;font-family:Georgia,"Iowan Old Style",serif;font-weight:400;font-style:italic}
+.danke ul{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.danke li b{color:var(--tuerkis-hell)}
+@media (max-width:760px){.danke ul{grid-template-columns:1fr}}
