@@ -77,3 +77,9 @@ h3{color:var(--tuerkis-hell);margin:24px 0 4px}
 .danke ul{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
 .danke li b{color:var(--tuerkis-hell)}
 @media (max-width:760px){.danke ul{grid-template-columns:1fr}}
+.version{background:var(--karte);border:1px solid var(--linie);border-radius:20px;padding:20px 24px;margin:22px 0}
+.version h2{margin:2px 0 10px}
+.version.bald{border-color:var(--gold)}
+.version.spaeter{background:none;border-style:dashed}
+.marke-v{margin:0;font-size:14px;color:var(--tuerkis-hell)}
+.version li{margin:6px 0}
